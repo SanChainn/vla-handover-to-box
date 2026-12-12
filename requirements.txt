@@ -1,0 +1,15 @@
+lerobot==0.4.4
+gym-aloha==0.1.5
+mujoco==3.8.1
+dm-control==1.0.41
+transformers==4.57.6
+diffusers==0.35.2
+accelerate
+huggingface-hub
+av
+imageio
+matplotlib
+pandas
+pillow
+pyarrow
+numpy

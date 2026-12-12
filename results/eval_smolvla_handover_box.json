@@ -1,0 +1,690 @@
+[
+  {
+    "condition": "clean_canonical",
+    "prompt": "Pick up the red cube with the right arm, hand it over to the left arm, and place it into the green box.",
+    "brightness": 1.0,
+    "n_episodes": 20,
+    "success_rate_pct": 95.0,
+    "mean_max_reward": 4.85,
+    "mean_step_ms": 7.478,
+    "effective_hz": 133.73,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 2000,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.739
+      },
+      {
+        "episode": 1,
+        "seed": 2001,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.243
+      },
+      {
+        "episode": 2,
+        "seed": 2002,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.289
+      },
+      {
+        "episode": 3,
+        "seed": 2003,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.207
+      },
+      {
+        "episode": 4,
+        "seed": 2004,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.255
+      },
+      {
+        "episode": 5,
+        "seed": 2005,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.175
+      },
+      {
+        "episode": 6,
+        "seed": 2006,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.211
+      },
+      {
+        "episode": 7,
+        "seed": 2007,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.252
+      },
+      {
+        "episode": 8,
+        "seed": 2008,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.284
+      },
+      {
+        "episode": 9,
+        "seed": 2009,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.534
+      },
+      {
+        "episode": 10,
+        "seed": 2010,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 8.1
+      },
+      {
+        "episode": 11,
+        "seed": 2011,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.805
+      },
+      {
+        "episode": 12,
+        "seed": 2012,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 8.11
+      },
+      {
+        "episode": 13,
+        "seed": 2013,
+        "max_reward": 2,
+        "final_reward": 0,
+        "success": false,
+        "mean_step_ms": 8.152
+      },
+      {
+        "episode": 14,
+        "seed": 2014,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.932
+      },
+      {
+        "episode": 15,
+        "seed": 2015,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.738
+      },
+      {
+        "episode": 16,
+        "seed": 2016,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 8.321
+      },
+      {
+        "episode": 17,
+        "seed": 2017,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 9.372
+      },
+      {
+        "episode": 18,
+        "seed": 2018,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 10.509
+      },
+      {
+        "episode": 19,
+        "seed": 2019,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 9.322
+      }
+    ]
+  },
+  {
+    "condition": "held_out_paraphrase",
+    "prompt": "Grasp the red block with the right gripper, transfer it to the left gripper, and drop it inside the green container.",
+    "brightness": 1.0,
+    "n_episodes": 20,
+    "success_rate_pct": 95.0,
+    "mean_max_reward": 4.95,
+    "mean_step_ms": 6.65,
+    "effective_hz": 150.38,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 2000,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 10.079
+      },
+      {
+        "episode": 1,
+        "seed": 2001,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 8.514
+      },
+      {
+        "episode": 2,
+        "seed": 2002,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.673
+      },
+      {
+        "episode": 3,
+        "seed": 2003,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.164
+      },
+      {
+        "episode": 4,
+        "seed": 2004,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.161
+      },
+      {
+        "episode": 5,
+        "seed": 2005,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.153
+      },
+      {
+        "episode": 6,
+        "seed": 2006,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.385
+      },
+      {
+        "episode": 7,
+        "seed": 2007,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.31
+      },
+      {
+        "episode": 8,
+        "seed": 2008,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.307
+      },
+      {
+        "episode": 9,
+        "seed": 2009,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.195
+      },
+      {
+        "episode": 10,
+        "seed": 2010,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.192
+      },
+      {
+        "episode": 11,
+        "seed": 2011,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.148
+      },
+      {
+        "episode": 12,
+        "seed": 2012,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.616
+      },
+      {
+        "episode": 13,
+        "seed": 2013,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.276
+      },
+      {
+        "episode": 14,
+        "seed": 2014,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.155
+      },
+      {
+        "episode": 15,
+        "seed": 2015,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.14
+      },
+      {
+        "episode": 16,
+        "seed": 2016,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.11
+      },
+      {
+        "episode": 17,
+        "seed": 2017,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.119
+      },
+      {
+        "episode": 18,
+        "seed": 2018,
+        "max_reward": 4,
+        "final_reward": 4,
+        "success": false,
+        "mean_step_ms": 6.129
+      },
+      {
+        "episode": 19,
+        "seed": 2019,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.169
+      }
+    ]
+  },
+  {
+    "condition": "low_light_0.60x",
+    "prompt": "Pick up the red cube with the right arm, hand it over to the left arm, and place it into the green box.",
+    "brightness": 0.6,
+    "n_episodes": 20,
+    "success_rate_pct": 95.0,
+    "mean_max_reward": 4.95,
+    "mean_step_ms": 6.308,
+    "effective_hz": 158.54,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 2000,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.19
+      },
+      {
+        "episode": 1,
+        "seed": 2001,
+        "max_reward": 4,
+        "final_reward": 0,
+        "success": false,
+        "mean_step_ms": 6.245
+      },
+      {
+        "episode": 2,
+        "seed": 2002,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.342
+      },
+      {
+        "episode": 3,
+        "seed": 2003,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.279
+      },
+      {
+        "episode": 4,
+        "seed": 2004,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 7.159
+      },
+      {
+        "episode": 5,
+        "seed": 2005,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.814
+      },
+      {
+        "episode": 6,
+        "seed": 2006,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.324
+      },
+      {
+        "episode": 7,
+        "seed": 2007,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.366
+      },
+      {
+        "episode": 8,
+        "seed": 2008,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.403
+      },
+      {
+        "episode": 9,
+        "seed": 2009,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.204
+      },
+      {
+        "episode": 10,
+        "seed": 2010,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.262
+      },
+      {
+        "episode": 11,
+        "seed": 2011,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.209
+      },
+      {
+        "episode": 12,
+        "seed": 2012,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.171
+      },
+      {
+        "episode": 13,
+        "seed": 2013,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.1
+      },
+      {
+        "episode": 14,
+        "seed": 2014,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.169
+      },
+      {
+        "episode": 15,
+        "seed": 2015,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.194
+      },
+      {
+        "episode": 16,
+        "seed": 2016,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.162
+      },
+      {
+        "episode": 17,
+        "seed": 2017,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.191
+      },
+      {
+        "episode": 18,
+        "seed": 2018,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.2
+      },
+      {
+        "episode": 19,
+        "seed": 2019,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 6.169
+      }
+    ]
+  },
+  {
+    "condition": "clean_fast_5steps",
+    "prompt": "Pick up the red cube with the right arm, hand it over to the left arm, and place it into the green box.",
+    "brightness": 1.0,
+    "n_episodes": 20,
+    "success_rate_pct": 85.0,
+    "mean_max_reward": 4.85,
+    "mean_step_ms": 4.464,
+    "effective_hz": 223.99,
+    "episodes": [
+      {
+        "episode": 0,
+        "seed": 2000,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.516
+      },
+      {
+        "episode": 1,
+        "seed": 2001,
+        "max_reward": 4,
+        "final_reward": 0,
+        "success": false,
+        "mean_step_ms": 4.465
+      },
+      {
+        "episode": 2,
+        "seed": 2002,
+        "max_reward": 4,
+        "final_reward": 0,
+        "success": false,
+        "mean_step_ms": 4.463
+      },
+      {
+        "episode": 3,
+        "seed": 2003,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.453
+      },
+      {
+        "episode": 4,
+        "seed": 2004,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.473
+      },
+      {
+        "episode": 5,
+        "seed": 2005,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.491
+      },
+      {
+        "episode": 6,
+        "seed": 2006,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.475
+      },
+      {
+        "episode": 7,
+        "seed": 2007,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.461
+      },
+      {
+        "episode": 8,
+        "seed": 2008,
+        "max_reward": 4,
+        "final_reward": 0,
+        "success": false,
+        "mean_step_ms": 4.446
+      },
+      {
+        "episode": 9,
+        "seed": 2009,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.414
+      },
+      {
+        "episode": 10,
+        "seed": 2010,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.453
+      },
+      {
+        "episode": 11,
+        "seed": 2011,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.452
+      },
+      {
+        "episode": 12,
+        "seed": 2012,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.446
+      },
+      {
+        "episode": 13,
+        "seed": 2013,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.432
+      },
+      {
+        "episode": 14,
+        "seed": 2014,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.511
+      },
+      {
+        "episode": 15,
+        "seed": 2015,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.422
+      },
+      {
+        "episode": 16,
+        "seed": 2016,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.45
+      },
+      {
+        "episode": 17,
+        "seed": 2017,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.46
+      },
+      {
+        "episode": 18,
+        "seed": 2018,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.472
+      },
+      {
+        "episode": 19,
+        "seed": 2019,
+        "max_reward": 5,
+        "final_reward": 5,
+        "success": true,
+        "mean_step_ms": 4.534
+      }
+    ]
+  }
+]
